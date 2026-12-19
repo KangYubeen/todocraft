@@ -1,5 +1,8 @@
 # ⛏ TodoCraft
 
+<img width="1899" height="936" alt="1797694253591_image" src="https://github.com/user-attachments/assets/9fbb0d58-4755-4755-85e2-651146bb6cfe" />
+
+
 블록 게임 감성의 픽셀 아트 디자인을 입힌 할 일 관리 웹 애플리케이션입니다.
 Flask와 Flask-SQLAlchemy로 만들었습니다.
 
