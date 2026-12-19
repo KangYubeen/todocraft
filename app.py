@@ -1,3 +1,4 @@
+import os
 from datetime import datetime, date
 
 from flask import Flask, render_template, request, redirect, url_for, flash
@@ -5,7 +6,7 @@ from flask_sqlalchemy import SQLAlchemy
 
 app = Flask(__name__)
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///todo.db"  # 같은 폴더(instance/)에 DB 파일 생성
-app.secret_key = "change-me"  # flash 알림 메시지에 필요
+app.secret_key = os.environ.get("SECRET_KEY", "dev-only-secret")  # 배포 시 환경 변수로 설정
 
 db = SQLAlchemy(app)
 
