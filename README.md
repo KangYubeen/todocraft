@@ -1,35 +1,41 @@
-# ✅ 할 일 목록 (Flask Todo App)
+# ⛏ TodoCraft
 
-Flask와 Flask-SQLAlchemy로 만든 할 일 관리 웹 애플리케이션입니다.
+블록 게임 감성의 픽셀 아트 디자인을 입힌 할 일 관리 웹 애플리케이션입니다.
+Flask와 Flask-SQLAlchemy로 만들었습니다.
 
 ## 주요 기능
 - 할 일 추가 / 수정 / 완료 표시 / 삭제 (CRUD)
-- 전체 · 진행 중 · 완료 필터
-- 남은 할 일 개수 표시, 완료 항목 일괄 삭제
-- SQLite DB에 저장되어 서버를 꺼도 데이터 유지
+- 마감일 설정, 기한이 지난 할 일 강조 표시
+- ⭐ 중요 표시 (중요한 할 일이 위로 정렬)
+- 키워드 검색
+- 최신순 / 마감일순 정렬, 전체 · 진행 중 · 완료 필터
+- 검색어와 정렬, 필터 상태를 함께 유지
+- 픽셀 노을 테마 디자인 (CSS 애니메이션: 흐르는 구름, 반딧불, 버튼 효과 등)
 
 ## 기술 스택
-- Python, Flask
-- Flask-SQLAlchemy (ORM), SQLite
-- Jinja2 템플릿, HTML/CSS
+- **Backend**: Python, Flask
+- **Database**: SQLite, Flask-SQLAlchemy (ORM)
+- **Frontend**: Jinja2 템플릿, HTML, CSS (외부 UI 라이브러리 없이 직접 작성)
 
 ## 실행 방법
 ```bash
 pip install -r requirements.txt
 python app.py
 ```
-브라우저에서 http://127.0.0.1:5000 접속
+브라우저에서 http://127.0.0.1:5000 에 접속하세요.
 
-## 구조
+## 프로젝트 구조
 ```
-todo-app/
+todocraft/
 ├── app.py              # 라우팅, DB 모델, CRUD 로직
 ├── requirements.txt
 └── templates/
-    └── index.html      # 화면 (Jinja2 템플릿)
+    └── index.html      # 화면 (Jinja2 템플릿 + CSS)
 ```
 
 ## 배운 점
-- Flask의 라우팅(`@app.route`)으로 URL과 기능을 연결하는 구조
-- ORM(SQLAlchemy)으로 SQL 없이 DB를 다루는 방법
-- POST 요청 후 redirect하는 PRG 패턴으로 새로고침 시 중복 등록 방지
+- Flask 라우팅(`@app.route`)으로 URL과 기능을 연결하는 구조를 익혔습니다.
+- SQLAlchemy ORM으로 SQL을 직접 쓰지 않고 DB를 다루는 방법을 익혔습니다.
+- 쿼리에 필터, 검색, 정렬 조건을 단계적으로 덧붙이는 방식으로 기능을 확장했습니다.
+- POST 요청 후 리다이렉트하는 PRG 패턴으로 새로고침할 때 중복 등록되는 문제를 막았습니다.
+- 모델을 바꿀 때 기존 DB와 구조가 맞지 않는 문제를 겪으면서, 실제 서비스에서는 Flask-Migrate 같은 마이그레이션 도구가 필요하다는 것을 알게 됐습니다.
