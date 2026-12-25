@@ -1,6 +1,7 @@
 # ⛏ TodoCraft
 
-<img width="1899" height="936" alt="1797694253591_image" src="https://github.com/user-attachments/assets/9fbb0d58-4755-4755-85e2-651146bb6cfe" />
+<img width="1899" height="936" alt="TodoCraft 실행 화면"
+src="https://github.com/user-attachments/assets/9fbb0d58-4755-4755-85e2-651146bb6cfe" />
 
 
 마인크래프트에서 영감을 받은 픽셀 아트 디자인의 할 일 관리 웹 애플리케이션입니다.
